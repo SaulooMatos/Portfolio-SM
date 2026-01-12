@@ -1,0 +1,481 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="utf-8" />
+  <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+  <meta name="description" content="Portfolio profissional de Saulo Matos, desenvolvedor full stack." />
+  <title>Portfolio - Saulo Matos</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fraunces:wght@400;600;700&family=Sora:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link href="styles.css" rel="stylesheet" />
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet" />
+</head>
+<body data-theme="dark">
+  <header id="header">
+    <nav class="container">
+      <a class="brand" href="#hero">SM</a>
+      <div class="menu-toggle" id="menu-toggle">
+        <i class="fas fa-bars"></i>
+      </div>
+      <ul class="header-center" id="nav-menu">
+        <li><a href="#about">Sobre</a></li>
+        <li><a href="#skills">Habilidades</a></li>
+        <li><a href="#projects">Projetos</a></li>
+        <li><a href="#minigame">Mini game</a></li>
+        <li><a href="#contato">Contato</a></li>
+      </ul>
+      <div class="header-right">
+        <div class="socials">
+          <a class="icon-link" href="https://www.instagram.com/sauloo_h/" target="_blank" rel="noreferrer">
+            <i class="fa-brands fa-instagram"></i>
+          </a>
+          <a class="icon-link" href="https://www.linkedin.com/in/saulo-matos-18a359269/" target="_blank" rel="noreferrer">
+            <i class="fa-brands fa-linkedin"></i>
+          </a>
+          <a class="icon-link" href="https://api.whatsapp.com/send?phone=5514996204876" target="_blank" rel="noreferrer">
+            <i class="fa-brands fa-whatsapp"></i>
+          </a>
+          <a class="icon-link" href="mailto:matossaulo.h@gmail.com" target="_blank" rel="noreferrer">
+            <i class="fa-solid fa-envelope"></i>
+          </a>
+        </div>
+        <label class="switch mobile-theme-toggle" aria-label="Alternar tema">
+          <input id="input" type="checkbox" checked />
+          <div class="slider round">
+            <div class="sun-moon">
+              <svg class="moon-dot" id="moon-dot-1" viewBox="0 0 100 100">
+                <circle cx="50" cy="50" r="50"></circle>
+              </svg>
+              <svg class="moon-dot" id="moon-dot-2" viewBox="0 0 100 100">
+                <circle cx="50" cy="50" r="50"></circle>
+              </svg>
+              <svg class="moon-dot" id="moon-dot-3" viewBox="0 0 100 100">
+                <circle cx="50" cy="50" r="50"></circle>
+              </svg>
+              <svg class="light-ray" id="light-ray-1" viewBox="0 0 100 100">
+                <circle cx="50" cy="50" r="50"></circle>
+              </svg>
+              <svg class="light-ray" id="light-ray-2" viewBox="0 0 100 100">
+                <circle cx="50" cy="50" r="50"></circle>
+              </svg>
+              <svg class="light-ray" id="light-ray-3" viewBox="0 0 100 100">
+                <circle cx="50" cy="50" r="50"></circle>
+              </svg>
+              <svg class="cloud-dark" id="cloud-1" viewBox="0 0 100 100">
+                <circle cx="50" cy="50" r="50"></circle>
+              </svg>
+              <svg class="cloud-dark" id="cloud-2" viewBox="0 0 100 100">
+                <circle cx="50" cy="50" r="50"></circle>
+              </svg>
+              <svg class="cloud-dark" id="cloud-3" viewBox="0 0 100 100">
+                <circle cx="50" cy="50" r="50"></circle>
+              </svg>
+              <svg class="cloud-light" id="cloud-4" viewBox="0 0 100 100">
+                <circle cx="50" cy="50" r="50"></circle>
+              </svg>
+              <svg class="cloud-light" id="cloud-5" viewBox="0 0 100 100">
+                <circle cx="50" cy="50" r="50"></circle>
+              </svg>
+              <svg class="cloud-light" id="cloud-6" viewBox="0 0 100 100">
+                <circle cx="50" cy="50" r="50"></circle>
+              </svg>
+            </div>
+            <div class="stars">
+              <svg class="star" id="star-1" viewBox="0 0 20 20">
+                <path
+                  d="M 0 10 C 10 10,10 10 ,0 10 C 10 10 , 10 10 , 10 20 C 10 10 , 10 10 , 20 10 C 10 10 , 10 10 , 10 0 C 10 10,10 10 ,0 10 Z">
+                </path>
+              </svg>
+              <svg class="star" id="star-2" viewBox="0 0 20 20">
+                <path
+                  d="M 0 10 C 10 10,10 10 ,0 10 C 10 10 , 10 10 , 10 20 C 10 10 , 10 10 , 20 10 C 10 10 , 10 10 , 10 0 C 10 10,10 10 ,0 10 Z">
+                </path>
+              </svg>
+              <svg class="star" id="star-3" viewBox="0 0 20 20">
+                <path
+                  d="M 0 10 C 10 10,10 10 ,0 10 C 10 10 , 10 10 , 10 20 C 10 10 , 10 10 , 20 10 C 10 10 , 10 10 , 10 0 C 10 10,10 10 ,0 10 Z">
+                </path>
+              </svg>
+              <svg class="star" id="star-4" viewBox="0 0 20 20">
+                <path
+                  d="M 0 10 C 10 10,10 10 ,0 10 C 10 10 , 10 10 , 10 20 C 10 10 , 10 10 , 20 10 C 10 10 , 10 10 , 10 0 C 10 10,10 10 ,0 10 Z">
+                </path>
+              </svg>
+            </div>
+          </div>
+        </label>
+      </div>
+    </nav>
+    <div class="menu-overlay" id="menu-overlay"></div>
+  </header>
+
+  <section id="hero" class="section">
+    <div class="hero-bg"></div>
+    <div class="container hero-grid">
+      <div class="hero-text">
+        <p class="eyebrow">Full Stack Developer</p>
+        <h1>Saulo Matos</h1>
+        <p class="lead">
+          Desenvolvedor full stack focado em arquitetura limpa, performance e experiências digitais premium.
+          Transformo ideias em produtos confiáveis, rápidos e com visual marcante.
+        </p>
+        <div class="hero-actions">
+          <a class="btn primary" href="#projects">Ver projetos</a>
+          <a class="btn ghost" href="#contato">Vamos conversar</a>
+        </div>
+        <div class="hero-highlights">
+          <span>APIs escaláveis</span>
+          <span>IA Aplicada</span>
+          <span>Automação e integrações</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="section">
+    <div class="container">
+      <div class="section-header">
+        <p class="eyebrow">Sobre</p>
+        <h2>Construo soluções completas, do conceito ao deploy.</h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-text">
+          <p>
+            Sou um desenvolvedor full stack apaixonado por tecnologia e resolução de problemas. Trabalho no front-end e no
+            back-end, entregando aplicações coesas, com código limpo, performance sólida e foco em experiência.
+          </p>
+          <p>
+            No back-end, atuo principalmente com Python e JavaScript (Node.js), construindo APIs e sistemas robustos.
+            Tenho experiência com bancos de dados MySQL, garantindo segurança e eficiência no armazenamento de dados.
+          </p>
+          <p>
+            Curto evoluir continuamente com novas tecnologias e boas práticas, mantendo o produto simples de usar,
+            confiável e pronto para crescer.
+          </p>
+        </div>
+        <div class="about-cards stagger">
+          <div class="about-card stagger-item">
+            <h3>Arquitetura & APIs</h3>
+            <p>Modelagem clara, integrações estáveis e documentação objetiva.</p>
+          </div>
+          <div class="about-card stagger-item">
+            <h3>IA aplicada</h3>
+            <p>Experiência com soluções usando Gemini e OpenAI para automação e ganhos reais de produtividade.</p>
+          </div>
+          <div class="about-card stagger-item">
+            <h3>Dados & Performance</h3>
+            <p>Consultas eficientes, caches e métricas para tomada de decisão.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills" class="section">
+    <div class="container">
+      <div class="section-header">
+        <p class="eyebrow">Habilidades</p>
+        <h2>Stack moderna com foco em produto e qualidade.</h2>
+      </div>
+      <div class="skills-grid stagger">
+        <div class="skill-card stagger-item"><i class="fa-brands fa-html5" style="color: #E44D26;"></i><span>HTML5</span></div>
+        <div class="skill-card stagger-item"><i class="fa-brands fa-css3-alt" style="color: #1572B6;"></i><span>CSS3</span></div>
+        <div class="skill-card stagger-item"><i class="fa-brands fa-js" style="color: #F7DF1E;"></i><span>JavaScript</span></div>
+        <div class="skill-card stagger-item"><i class="fa-brands fa-react" style="color: #61DAFB;"></i><span>React</span></div>
+        <div class="skill-card stagger-item"><i class="fa-solid fa-database" style="color: #00758F;"></i><span>MySQL</span></div>
+        <div class="skill-card stagger-item"><i class="fa-brands fa-python" style="color: #3776AB;"></i><span>Python</span></div>
+        <div class="skill-card stagger-item"><i class="fa-brands fa-github" style="color: #181717;"></i><span>GitHub</span></div>
+        <div class="skill-card stagger-item"><i class="fa-brands fa-node" style="color: #339933;"></i><span>Node.js</span></div>
+        <div class="skill-card stagger-item"><i class="fa-brands fa-docker" style="color: #2496ED;"></i><span>Docker</span></div>
+        <div class="skill-card stagger-item"><i class="fa-solid fa-brain" style="color: #9AA4FF;"></i><span>IA</span></div>
+        <div class="skill-card stagger-item">
+          <img alt="MongoDB" class="skill-logo" src="imagens/mongodb-logo.svg" loading="lazy" />
+          <span>MongoDB</span>
+        </div>
+        <div class="skill-card stagger-item"><i class="fa-brands fa-google" style="color: #4285F4;"></i><span>GCP</span></div>
+        <div class="skill-card stagger-item">
+          <img alt="Azure DevOps" class="skill-logo" src="imagens/azure-devops.svg" loading="lazy" />
+          <span>Azure DevOps</span>
+        </div>
+        <div class="skill-card stagger-item"><i class="fa-solid fa-database" style="color: #3B82F6;"></i><span>SQL</span></div>
+        <div class="skill-card stagger-item">
+          <img alt="SQL Server" class="skill-logo" src="imagens/sqlserver.svg" loading="lazy" />
+          <span>SQL Server</span>
+        </div>
+        <div class="skill-card stagger-item">
+          <img alt="C#" class="csharp-icon" src="imagens/csharp-logo.png" loading="lazy" />
+          <span>C#</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="stack-map" class="section">
+    <div class="container">
+      <div class="section-header">
+        <p class="eyebrow">Stack map</p>
+        <h2>Um panorama rapido das areas onde atuo.</h2>
+      </div>
+      <div class="stack-map stagger">
+        <div class="stack-group stagger-item">
+          <h3>Front-end</h3>
+          <div class="stack-pills">
+            <span>React</span>
+            <span>UI Systems</span>
+            <span>Performance</span>
+            <span>Design tokens</span>
+          </div>
+        </div>
+        <div class="stack-group stagger-item">
+          <h3>Back-end</h3>
+          <div class="stack-pills">
+            <span>Node.js</span>
+            <span>Python</span>
+            <span>APIs REST</span>
+            <span>Observabilidade</span>
+          </div>
+        </div>
+        <div class="stack-group stagger-item">
+          <h3>Dados</h3>
+          <div class="stack-pills">
+            <span>MySQL</span>
+            <span>SQL Server</span>
+            <span>MongoDB</span>
+            <span>ETL</span>
+          </div>
+        </div>
+        <div class="stack-group stagger-item">
+          <h3>Cloud & DevOps</h3>
+          <div class="stack-pills">
+            <span>Docker</span>
+            <span>GCP</span>
+            <span>Azure DevOps</span>
+            <span>CI/CD</span>
+          </div>
+        </div>
+        <div class="stack-group stagger-item">
+          <h3>IA aplicada</h3>
+          <div class="stack-pills">
+            <span>OpenAI</span>
+            <span>Gemini</span>
+            <span>Automacao</span>
+            <span>RAG</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects" class="section">
+    <div class="container">
+      <div class="section-header">
+        <p class="eyebrow">Projetos</p>
+        <h2>Produtos com foco em performance, clareza e entrega.</h2>
+      </div>
+      <div class="project-cards-container stagger">
+        <div class="card card-featured stagger-item">
+          <div class="card-content">
+            <p class="tag">Projeto em destaque</p>
+            <h3>Jogo Donkey Kong</h3>
+            <p>Runner em canvas com fases dinâmicas e mecânicas responsivas.</p>
+            <div class="buttons">
+              <button class="btn btn-card-entry" id="open-modal">Entrar no card</button>
+            </div>
+          </div>
+        </div>
+        <div class="card stagger-item">
+          <div class="card-content">
+            <p class="tag">Em breve</p>
+            <h3>Projeto 2</h3>
+            <p>Em breve um novo projeto!</p>
+            <div class="buttons">
+              <button class="btn btn-card-entry" id="open-modal-2">Entrar no card</button>
+            </div>
+          </div>
+        </div>
+        <div class="card stagger-item">
+          <div class="card-content">
+            <p class="tag">Em breve</p>
+            <h3>Projeto 3</h3>
+            <p>Em breve um novo projeto!</p>
+            <div class="buttons">
+              <button class="btn btn-card-entry" id="open-modal-3">Entrar no card</button>
+            </div>
+          </div>
+        </div>
+        <div class="card stagger-item">
+          <div class="card-content">
+            <p class="tag">Em breve</p>
+            <h3>Projeto 4</h3>
+            <p>Em breve um novo projeto!</p>
+            <div class="buttons">
+              <button class="btn btn-card-entry" id="open-modal-4">Entrar no card</button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="projetos-link-container">
+        <a class="contato-btn" href="https://github.com/SaulooMatos?tab=repositories" target="_blank" rel="noreferrer">
+          Ver todos os projetos no GitHub
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section id="minigame" class="section">
+    <div class="container">
+      <div class="section-header">
+        <p class="eyebrow">Mini game</p>
+        <h2>Pulse Sync: acerte o timing e marque pontos.</h2>
+      </div>
+      <div class="game-card">
+        <div class="game-panel">
+          <div class="game-stats">
+            <div>
+              <span class="game-label">Score</span>
+              <span id="game-score" class="game-value">0</span>
+            </div>
+            <div>
+              <span class="game-label">Streak</span>
+              <span id="game-streak" class="game-value">0</span>
+            </div>
+            <div>
+              <span class="game-label">Melhor</span>
+              <span id="game-best" class="game-value">0</span>
+            </div>
+          </div>
+          <div class="game-track" aria-hidden="true">
+            <div class="game-target" id="game-target"></div>
+            <div class="game-indicator" id="game-indicator"></div>
+          </div>
+          <div class="game-controls">
+            <button class="btn primary" id="game-start">Iniciar</button>
+            <button class="btn ghost" id="game-stop" disabled>Parar</button>
+            <button class="btn ghost" id="game-reset">Reset</button>
+          </div>
+          <p class="game-hint">
+            Clique em iniciar e pare o pulso dentro da faixa clara. A cada acerto, a faixa muda de lugar.
+          </p>
+          <p class="game-message" id="game-message">Pronto para testar seus reflexos?</p>
+        </div>
+        <div class="game-aside">
+          <h3>Interação rápida</h3>
+          <p>
+            Um mini game leve para quebrar o gelo e mostrar que o portfolio também pode divertir. É simples, rápido e
+            funciona em mobile.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <script src="scripts.js"></script>
+
+  <section class="contato-section section" id="contato">
+    <div class="contato-container">
+      <div class="section-header centered">
+        <p class="eyebrow">Contato</p>
+        <h2>Vamos conversar?</h2>
+      </div>
+      <p class="frase-cta">Se você chegou até aqui, entre em contato comigo.</p>
+      <form class="contato-form" action="https://formsubmit.co/matossaulo.h@gmail.com" method="POST">
+        <input name="name" placeholder="Seu nome *" required type="text" />
+        <input name="email" placeholder="Seu email *" required type="email" />
+        <textarea name="message" placeholder="Sua mensagem *" required></textarea>
+        <input type="hidden" name="_captcha" value="false" />
+        <input type="hidden" name="_next" value="https://sauloomatos.github.io/sucesso.html" />
+        <button type="submit">Enviar Mensagem</button>
+      </form>
+
+      <div class="contato-links">
+        <a
+          class="contato-btn"
+          href="https://wa.me/5514996204876?text=Ol%C3%A1%2C+gostaria+de+conversar+sobre+um+projeto%21"
+          target="_blank"
+          rel="noreferrer"
+        >WhatsApp</a>
+        <a class="contato-btn" href="imagens/curriculo_saulo_matos.pdf" target="_blank" rel="noreferrer">Ver currículo</a>
+        <a class="contato-btn" href="https://www.linkedin.com/in/saulo-matos-18a359269/" target="_blank" rel="noreferrer">
+          LinkedIn
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 Saulo Henrique de Oliveira Matos.</p>
+  </footer>
+
+  <div id="modal-projeto" class="modal">
+    <div class="modal-content">
+      <span class="close-button" id="close-modal">&times;</span>
+      <div class="descricao-header">
+        <a href="https://sauloomatos.github.io/Donkey-Kong-Jogo-Final/" target="_blank" rel="noreferrer">Jogar</a>
+        <a href="https://github.com/SaulooMatos/Donkey-Kong-Jogo" target="_blank" rel="noreferrer">Repositório</a>
+      </div>
+      <div class="descricao-main-text">
+        Este projeto foi desenvolvido com HTML, CSS e JavaScript puro. É um runner em que o jogador controla o Donkey Kong
+        para pular obstáculos em tela. O jogo utiliza a tag <code>&lt;canvas&gt;</code> para renderizar os elementos
+        visuais, com eventos de teclado ou toque para detectar os pulos. Há sistema de fases, mudança de cenário, aumento
+        de velocidade e pontuação dinâmica.
+      </div>
+      <div class="imagens-secundarias">
+        <div class="imagem-bloco">
+          <img src="imagens/Kong-Pulando.jpg" alt="Donkey Kong pulando" class="modal-img" loading="eager" decoding="async" />
+          <p class="modal-paragrafo"><strong>1. Estrutura do código e mecânica de jogo.</strong></p>
+          <p class="modal-paragrafo">
+            O personagem Donkey Kong é movimentado aplicando a classe CSS <code>jump</code>, que altera sua posição via
+            animação. O controle é feito via eventos <code>keydown</code> e <code>touchstart</code>, acionando a função
+            <code>jump()</code> que aplica o movimento por tempo determinado. A colisão com obstáculos é detectada
+            comparando a posição horizontal do cano (<code>pipe</code>) com a altura do Donkey Kong.
+          </p>
+        </div>
+        <div class="imagem-bloco">
+          <img src="imagens/cenarios.jpg" alt="Fases e cenários do jogo" class="modal-img" loading="eager" decoding="async" />
+          <p class="modal-paragrafo"><strong>2. Fases e progressão.</strong></p>
+          <p class="modal-paragrafo">
+            O jogo possui múltiplas fases, controladas por um contador de obstáculos evitados. A cada 10 obstáculos
+            ultrapassados, a função <code>switchPhase()</code> é chamada, atualizando o plano de fundo com uma nova imagem
+            e aumentando a velocidade do obstáculo. Isso adiciona um desafio progressivo ao jogador.
+          </p>
+        </div>
+        <div class="imagem-bloco">
+          <img src="imagens/Obstaculos.jpg" alt="Obstáculos e inimigos" class="modal-img" loading="eager" decoding="async" />
+          <p class="modal-paragrafo"><strong>3. Obstáculos e elementos dinâmicos.</strong></p>
+          <p class="modal-paragrafo">
+            Os inimigos, como o tubarão e a baleia, são alternados conforme a fase usando a troca da imagem da tag
+            <code>pipe</code>. O sistema também inclui um painel com contadores de tempo, pulos, pontuação e recorde local
+            utilizando <code>localStorage</code>. A música de fundo e os efeitos sonoros são ativados na primeira
+            interação do usuário com a página.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div id="modal-projeto-2" class="modal">
+    <div class="modal-content">
+      <span class="close-button" id="close-modal-2">&times;</span>
+      <div class="descricao-main-text">Em breve!</div>
+    </div>
+  </div>
+
+  <div id="modal-projeto-3" class="modal">
+    <div class="modal-content">
+      <span class="close-button" id="close-modal-3">&times;</span>
+      <div class="descricao-main-text">Em breve!</div>
+    </div>
+  </div>
+
+  <div id="modal-projeto-4" class="modal">
+    <div class="modal-content">
+      <span class="close-button" id="close-modal-4">&times;</span>
+      <div class="descricao-main-text">Em breve!</div>
+    </div>
+  </div>
+</body>
+</html>
